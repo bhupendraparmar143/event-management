@@ -15,6 +15,10 @@ dist/
 frontend/dist/
 build/
 
+# Local dev uploads
+backend/uploads/
+uploads/
+
 # Logs
 logs/
 *.log
